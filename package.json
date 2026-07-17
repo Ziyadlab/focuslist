@@ -1,0 +1,12 @@
+{
+  "name": "focuslist",
+  "version": "1.0.0",
+  "description": "FocusList - a small task manager built for CSE325 Assignment 3/4",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

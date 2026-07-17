@@ -1,0 +1,4 @@
+node_modules/
+jest-results.json
+coverage/
+.DS_Store
